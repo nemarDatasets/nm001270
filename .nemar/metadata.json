@@ -1,0 +1,103 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Joshua Kosnoff": {
+      "orcid": "0000-0003-3799-4216"
+    },
+    "Kai Yu": {
+      "orcid": "0000-0002-4778-4389"
+    },
+    "Bin He": {
+      "orcid": "0000-0003-2944-8602"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.25583334.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41467-024-48576-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001270",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001270",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "tFUS-EEG-BCI mVEP Speller Dataset for \"Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention\"",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "3.40 GB (177 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG dataset from 25 healthy participants performing a visual motion-based brain-computer interface (mVEP speller) task combined with transcranial focused ultrasound (tFUS) targeting visual area V5. Conditions include tFUS with different parameters, sham/decoupled stimulation, and non-modulated testing, used to examine how tFUS modulates feature-based attention and BCI performance. Data are provided in BIDS format as BrainVision recordings at 1000 Hz.",
+  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz from 25 healthy human subjects performing a motion visual evoked potential (mVEP) speller BCI task under tFUS to V5, sham (decoupled), and non-modulated conditions. The study was approved by the Advarra Institutional Review Board.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "transcranial focused ultrasound"
+    },
+    {
+      "term": "motion visual evoked potential"
+    },
+    {
+      "term": "feature-based attention"
+    },
+    {
+      "term": "visual area V5"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "NIH",
+      "award_number": "R01NS124564"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "R01AT009263"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "U18EB029354"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "T32EB029365"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "RF1NS131069"
+    }
+  ],
+  "source_hash": "ce178495803b73a59cf08924c730d24565f58305ff6a6e2227dddbba49f6af21"
+}
