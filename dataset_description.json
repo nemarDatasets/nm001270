@@ -1,0 +1,26 @@
+{
+  "Name": "tFUS-EEG-BCI mVEP Speller Dataset for \"Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Joshua Kosnoff",
+    "Kai Yu",
+    "Bin He"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.25583334.v1",
+      "URL": "https://figshare.com/articles/dataset/tFUS-EEG-BCI_mVEP_Speller_Dataset_for_Transcranial_Focused_Ultrasound_to_V5_Enhances_Human_Visual_Motion_Brain-Computer_Interface_by_Modulating_Feature-Based_Attention_/25583334/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41467-024-48576-8",
+    "https://figshare.com/articles/dataset/tFUS-EEG-BCI_mVEP_Speller_Dataset_for_Transcranial_Focused_Ultrasound_to_V5_Enhances_Human_Visual_Motion_Brain-Computer_Interface_by_Modulating_Feature-Based_Attention_/25583334/1"
+  ],
+  "EthicsApprovals": [
+    "It was reviewed and approved by the Advarra Institutional Review Board (protocol number: STUDY2017_00000426)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
