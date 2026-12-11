@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tFUS-EEG-BCI mVEP Speller Dataset for \"Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention\"",
-  "description": "EEG recordings from 25 healthy participants performing a visual motion-based (mVEP) speller brain-computer interface task, combined with transcranial focused ultrasound (tFUS) targeting visual area V5. The dataset supports investigation of how tFUS to V5 modulates feature-based attention and enhances BCI performance. Conditions include tFUS with different parameters, sham/decoupled, and non-modulated testing.",
-  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz in BrainVision format during an mVEP speller BCI task. Conditions included tFUS to V5 (two tFUS conditions), a decoupled sham, and non-modulated testing.",
+  "description": "EEG recordings from 25 healthy participants performing a visual motion-based brain-computer interface (mVEP speller) task combined with transcranial focused ultrasound (tFUS) targeting the human motion-sensitive area V5. The dataset supports investigation of how tFUS to V5 modulates feature-based attention and improves BCI performance across sham, non-modulated, and tFUS conditions. Data are packaged in BIDS as BrainVision recordings.",
+  "methods_description": "EEG was recorded with Brain Products amplifiers at 1000 Hz while participants performed a motion visual evoked potential (mVEP) speller task. Recordings are labelled with the task names decoupledshamtesting, nonmodulatedtesting, tfusgctesting and tfusgptesting, taken from the upstream file names; these presumably correspond to different tFUS/sham conditions, but this interpretation is not confirmed. Test, pilot and training recordings were excluded from the BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -86,6 +86,19 @@
     {
       "funder_name": "NIH",
       "award_number": "RF1NS131069"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "R01NS096761"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "R01NS127849"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "award_number": "DGE2140739",
+      "award_title": "Graduate Research Fellowship Program"
     }
   ],
   "resource_type_general": "Dataset",
@@ -106,5 +119,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4208cfbd0be0e0d73ad3b283d0d38eb11bdad244a75a63e3b1eec078be88647e"
+  "source_hash": "8f8cccf5f726aa297ff28521fb0d2e418a6953f15d7087eddbeae70cecf91f14"
 }
