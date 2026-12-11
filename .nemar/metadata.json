@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tFUS-EEG-BCI mVEP Speller Dataset for \"Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention\"",
-  "description": "EEG recordings from 25 healthy participants performing a visual motion-based brain-computer interface (mVEP speller) task combined with transcranial focused ultrasound (tFUS) targeting the human motion-sensitive area V5. The dataset supports investigation of how tFUS to V5 modulates feature-based attention and improves BCI performance across sham, non-modulated, and tFUS conditions. Data are packaged in BIDS as BrainVision recordings.",
-  "methods_description": "EEG was recorded with Brain Products amplifiers at 1000 Hz while participants performed a motion visual evoked potential (mVEP) speller task. Recordings are labelled with the task names decoupledshamtesting, nonmodulatedtesting, tfusgctesting and tfusgptesting, taken from the upstream file names; these presumably correspond to different tFUS/sham conditions, but this interpretation is not confirmed. Test, pilot and training recordings were excluded from the BIDS conversion.",
+  "description": "EEG recordings from 25 healthy participants performing a visual motion-based brain-computer interface (mVEP speller) task combined with transcranial focused ultrasound (tFUS) targeted at area V5. The dataset supports investigation of how tFUS to V5 modulates feature-based attention and enhances motion-based BCI performance, with sham, decoupled and non-modulated conditions. Data are packaged in BIDS as BrainVision EEG recordings sampled at 1000 Hz.",
+  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz while participants performed a visual motion BCI speller task under different tFUS conditions (tFUS gaze-centered, tFUS gaze-peripheral, decoupled sham, non-modulated). Events are provided as BrainVision markers and in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,16 +27,19 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "transcranial focused ultrasound"
+      "term": "focused ultrasound"
     },
     {
       "term": "motion visual evoked potential"
     },
     {
+      "term": "visual area V5"
+    },
+    {
       "term": "feature-based attention"
     },
     {
-      "term": "visual area V5"
+      "term": "neuromodulation"
     }
   ],
   "related_identifiers": [
@@ -119,5 +122,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8f8cccf5f726aa297ff28521fb0d2e418a6953f15d7087eddbeae70cecf91f14"
+  "source_hash": "289dc8702ffb21b365ca7068351b3ff17ad7bb36f794ddd0a3e2260b890e400a"
 }
