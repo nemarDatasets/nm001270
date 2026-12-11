@@ -11,7 +11,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.25583334.v1",
-      "URL": "https://figshare.com/articles/dataset/tFUS-EEG-BCI_mVEP_Speller_Dataset_for_Transcranial_Focused_Ultrasound_to_V5_Enhances_Human_Visual_Motion_Brain-Computer_Interface_by_Modulating_Feature-Based_Attention_/25583334/1"
+      "URL": "https://figshare.com/articles/dataset/tFUS-EEG-BCI_mVEP_Speller_Dataset_for_Transcranial_Focused_Ultrasound_to_V5_Enhances_Human_Visual_Motion_Brain-Computer_Interface_by_Modulating_Feature-Based_Attention_/25583334/1",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -21,6 +22,6 @@
   "EthicsApprovals": [
     "It was reviewed and approved by the Advarra Institutional Review Board (protocol number: STUDY2017_00000426)."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

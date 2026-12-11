@@ -10,10 +10,10 @@ This BIDS dataset contains 88 recordings (88 BrainVision) from 25 subject labels
 
 ## Citation and contact
 
-Joshua Kosnoff, Kai Yu, Bin He. "tFUS-EEG-BCI mVEP Speller Dataset for "Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention"". https://figshare.com/articles/dataset/tFUS-EEG-BCI_mVEP_Speller_Dataset_for_Transcranial_Focused_Ultrasound_to_V5_Enhances_Human_Visual_Motion_Brain-Computer_Interface_by_Modulating_Feature-Based_Attention_/25583334/1. This deposit is a signal-identical BIDS conversion of that release.
+Joshua Kosnoff, Kai Yu, Bin He. "tFUS-EEG-BCI mVEP Speller Dataset for "Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention"". https://figshare.com/articles/dataset/tFUS-EEG-BCI_mVEP_Speller_Dataset_for_Transcranial_Focused_Ultrasound_to_V5_Enhances_Human_Visual_Motion_Brain-Computer_Interface_by_Modulating_Feature-Based_Attention_/25583334/1. This deposit packages that release into BIDS format.
 
 ## Source
-Upstream record: tFUS-EEG-BCI mVEP Speller Dataset for "Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention", https://doi.org/10.6084/m9.figshare.25583334.v1 (CC-BY-4.0), retrieved 2026-12-05.
+Upstream record: tFUS-EEG-BCI mVEP Speller Dataset for "Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention", https://doi.org/10.6084/m9.figshare.25583334.v1 (version 1, CC-BY-4.0), retrieved 2026-12-05.
 Associated publication: https://doi.org/10.1038/s41467-024-48576-8
 
 ## What was converted
@@ -39,7 +39,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 
 ## At a glance
 
-- 25 participant(s); 88 EEG recording(s); task(s): decoupledshamtesting, nonmodulatedtesting, tfusgctesting, tfusgptesting; device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
+- 25 participant(s); 88 EEG recording(s); task(s): decoupledshamtesting, nonmodulatedtesting, tfusgctesting, tfusgptesting; device (sidecar): Brain Products; sampling 1000.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
 
 ## Licence basis
 
