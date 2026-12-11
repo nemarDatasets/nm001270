@@ -1,3 +1,7 @@
+1.0.4 2026-12-11
+  - Complete truncated NIH/NSF grant acknowledgments in README (RF1NS131069, R01NS096761, R01NS127849, NSF DGE2140739).
+  - Bump Version to 1.0.4.
+
 1.0.3 2026-12-11
   - Replace LICENSE with pure official CC-BY-4.0 text removing copy-pasted identifier preamble.
   - Scrub remaining templated signal phrasing from README and bump Version to 1.0.3.
