@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tFUS-EEG-BCI mVEP Speller Dataset for \"Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention\"",
-  "description": "EEG dataset from 25 healthy participants performing a visual motion-based brain-computer interface (motion visual evoked potential speller) task combined with transcranial focused ultrasound (tFUS) targeting V5. The recordings cover tFUS, sham, decoupled sham and non-modulated testing conditions, and were collected to test whether V5 neuromodulation enhances BCI performance by modulating feature-based attention. Data are provided in BIDS format as BrainVision recordings sampled at 1000 Hz.",
-  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz while participants performed a motion VEP speller BCI task under tFUS to V5 (two tFUS conditions), decoupled sham, and non-modulated conditions. Recordings are stored in BrainVision format with event markers listed in events.tsv.",
+  "description": "EEG recordings from 25 healthy participants performing a visual motion-based (mVEP) speller brain-computer interface task, combined with transcranial focused ultrasound (tFUS) targeting visual area V5. The dataset supports investigation of how tFUS to V5 modulates feature-based attention and enhances BCI performance. Conditions include tFUS with different parameters, sham/decoupled, and non-modulated testing.",
+  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz in BrainVision format during an mVEP speller BCI task. Conditions included tFUS to V5 (two tFUS conditions), a decoupled sham, and non-modulated testing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,7 +22,9 @@
       "term": "EEG"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "transcranial focused ultrasound"
@@ -34,7 +36,7 @@
       "term": "feature-based attention"
     },
     {
-      "term": "V5"
+      "term": "visual area V5"
     }
   ],
   "related_identifiers": [
@@ -104,5 +106,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4555f5c5e4d4ab6476800e1d4fe8c56badbd1e375af3e210467ce36924011388"
+  "source_hash": "4208cfbd0be0e0d73ad3b283d0d38eb11bdad244a75a63e3b1eec078be88647e"
 }
