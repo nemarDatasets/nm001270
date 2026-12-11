@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "tFUS-EEG-BCI mVEP Speller Dataset for \"Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention\"",
+  "description": "EEG dataset from 25 healthy participants performing a visual motion-based brain-computer interface (motion visual evoked potential speller) task combined with transcranial focused ultrasound (tFUS) targeting V5. The recordings cover tFUS, sham, decoupled sham and non-modulated testing conditions, and were collected to test whether V5 neuromodulation enhances BCI performance by modulating feature-based attention. Data are provided in BIDS format as BrainVision recordings sampled at 1000 Hz.",
+  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz while participants performed a motion VEP speller BCI task under tFUS to V5 (two tFUS conditions), decoupled sham, and non-modulated conditions. Recordings are stored in BrainVision format with event markers listed in events.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Joshua Kosnoff": {
       "orcid": "0000-0003-3799-4216"
@@ -12,6 +17,26 @@
       "orcid": "0000-0003-2944-8602"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "transcranial focused ultrasound"
+    },
+    {
+      "term": "motion visual evoked potential"
+    },
+    {
+      "term": "feature-based attention"
+    },
+    {
+      "term": "V5"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.25583334.v1",
@@ -32,49 +57,11 @@
       "identifier": "https://nemar.org/dataset/nm001270",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "tFUS-EEG-BCI mVEP Speller Dataset for \"Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "3.40 GB (177 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "EEG dataset from 25 healthy participants performing a visual motion-based brain-computer interface (mVEP speller) task combined with transcranial focused ultrasound (tFUS) targeting visual area V5. Conditions include tFUS with different parameters, sham/decoupled stimulation, and non-modulated testing, used to examine how tFUS modulates feature-based attention and BCI performance. Data are provided in BIDS format as BrainVision recordings at 1000 Hz.",
-  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz from 25 healthy human subjects performing a motion visual evoked potential (mVEP) speller BCI task under tFUS to V5, sham (decoupled), and non-modulated conditions. The study was approved by the Advarra Institutional Review Board.",
-  "keywords": [
-    {
-      "term": "EEG"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "transcranial focused ultrasound"
-    },
-    {
-      "term": "motion visual evoked potential"
-    },
-    {
-      "term": "feature-based attention"
-    },
-    {
-      "term": "visual area V5"
+      "identifier": "10.1101/2023.09.04.556252",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -99,5 +86,23 @@
       "award_number": "RF1NS131069"
     }
   ],
-  "source_hash": "ce178495803b73a59cf08924c730d24565f58305ff6a6e2227dddbba49f6af21"
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "3.40 GB (177 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "4555f5c5e4d4ab6476800e1d4fe8c56badbd1e375af3e210467ce36924011388"
 }
