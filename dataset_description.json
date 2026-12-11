@@ -23,5 +23,6 @@
     "It was reviewed and approved by the Advarra Institutional Review Board (protocol number: STUDY2017_00000426)."
   ],
   "Version": "1.0.4",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001270"
 }
